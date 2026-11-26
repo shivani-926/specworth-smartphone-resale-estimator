@@ -1,4 +1,5 @@
 # SpecWorth - Used Smartphone Trade-In & Resale Value Estimator
+**Live App:** [Launch SpecWorth on Streamlit Cloud](https://your-live-url.streamlit.app)
 
 An end-to-end Machine Learning regression pipeline and interactive Streamlit web application that estimates fair trade-in values for used smartphones, explains every valuation via SHAP, and forecasts 24-month depreciation.
 
