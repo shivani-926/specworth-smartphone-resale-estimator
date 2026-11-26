@@ -1,0 +1,85 @@
+{
+  "dropdowns": {
+    "brand": [
+      "Apple",
+      "Google",
+      "OnePlus",
+      "Realme",
+      "Samsung",
+      "Vivo",
+      "Xiaomi"
+    ],
+    "os_type": [
+      "Android",
+      "iOS"
+    ],
+    "city_tier": [
+      "Tier1",
+      "Tier2",
+      "Tier3"
+    ],
+    "seller_type": [
+      "Individual",
+      "Store"
+    ],
+    "condition": [
+      "Poor",
+      "Fair",
+      "Good",
+      "Excellent"
+    ]
+  },
+  "defaults": {
+    "brand": "Apple",
+    "os_type": "Android",
+    "city_tier": "Tier3",
+    "seller_type": "Individual",
+    "condition": "Good",
+    "release_year": 2022.0,
+    "ram_gb": 8.0,
+    "storage_gb": 256.0,
+    "screen_size_inches": 6.25,
+    "battery_capacity": 4755.0,
+    "processor_score": 70.0,
+    "camera_score": 69.0,
+    "has_5g": 1.0,
+    "original_price": 80734.0,
+    "purchase_year": 2024.0,
+    "age_months": 36.0,
+    "usage_hours_per_day": 6.4,
+    "battery_health": 77.5,
+    "screen_cracked": 0.0,
+    "body_damage": 0.0,
+    "repair_history": 0.0,
+    "water_damage": 0.0,
+    "warranty_remaining_months": 6.0,
+    "box_available": 1.0,
+    "charger_available": 1.0,
+    "market_demand_score": 70.0,
+    "damage_score": 0.0,
+    "accessory_score": 2.0,
+    "total_usage_hours": 5472.0,
+    "specs_index": 70.0
+  },
+  "mae": 1912.3511268412828,
+  "metrics": {
+    "rmse": 2452.488857174534,
+    "mae": 1912.3511268412828,
+    "mape": 14.486281745617358,
+    "r2": 0.9776126292037364
+  },
+  "target": "resale_price",
+  "dropped_columns": [
+    "model"
+  ],
+  "tuned_model": "lightgbm",
+  "best_params": {
+    "model__subsample": 0.7,
+    "model__num_leaves": 31,
+    "model__n_estimators": 200,
+    "model__min_child_samples": 20,
+    "model__max_depth": 8,
+    "model__learning_rate": 0.1,
+    "model__colsample_bytree": 0.85
+  }
+}
